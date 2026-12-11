@@ -1,0 +1,12 @@
+{
+  "expo": {
+    "name": "TIKA GO",
+    "slug": "tika-go",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {"backgroundColor": "#F47B20"},
+    "ios": {"supportsTablet": true, "bundleIdentifier": "com.tikago.app"},
+    "android": {"package": "com.tikago.app", "adaptiveIcon": {"backgroundColor": "#F47B20"}}
+  }
+}
